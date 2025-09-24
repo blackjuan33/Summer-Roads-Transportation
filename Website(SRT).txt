@@ -1,0 +1,401 @@
+doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Summer Roads Transportation — Medical Courier Services | Houston</title>
+  <meta name="description" content="Summer Roads Transportation — HIPAA-aware medical courier service in Houston. Same-day & scheduled specimen transport, temperature-controlled, insured." />
+  <meta name="keywords" content="medical courier, specimen transport, HIPAA courier, temperature-controlled courier, Houston medical courier" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+
+  <!-- Open Graph for social previews -->
+  <meta property="og:title" content="Summer Roads Transportation — Medical Courier Services" />
+  <meta property="og:description" content="HIPAA-aware, temperature-monitored specimen and medication transport for clinics, labs and pharmacies." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com" />
+
+  <style>
+    :root{
+      --green:#154a35;   /* primary */
+      --gold:#b99744;    /* accent */
+      --bg:#f4eadc;      /* neutral background */
+      --muted:#6a6a6a;
+      --radius:12px;
+      --maxwidth:1100px;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:#14221b;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      justify-content:center;
+      padding:28px 16px;
+    }
+    .site{
+      width:100%;
+      max-width:var(--maxwidth);
+      background:linear-gradient(180deg, rgba(255,255,255,0.82), rgba(255,255,255,0.86));
+      border-radius:18px;
+      box-shadow: 0 12px 40px rgba(20,30,20,0.08);
+      overflow:hidden;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      padding:18px 28px;
+      border-bottom:1px solid rgba(20,30,20,0.06);
+    }
+    .logo{
+      width:86px;
+      height:86px;
+      flex:0 0 86px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:transparent;
+    }
+    .logo img{max-width:100%; max-height:100%; object-fit:contain}
+    .brand {
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+    }
+    .brand h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.6px;
+      color:var(--green);
+    }
+    .brand p{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .nav{
+      margin-left:auto;
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+    .btn {
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      display:inline-block;
+    }
+    .btn-primary{
+      background:var(--green);
+      color:#fff;
+      border:0;
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--green);
+      border:2px solid rgba(21,74,53,0.08);
+    }
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:center;
+      padding:28px;
+    }
+    .hero-left h2{
+      font-size:28px;
+      margin:0 0 10px 0;
+      color:var(--green);
+      letter-spacing:0.4px;
+    }
+    .hero-left p{margin:0 0 18px 0; color:#264036; font-size:15px; line-height:1.45}
+    .kpis{display:flex; gap:12px; margin-top:12px; flex-wrap:wrap}
+    .kpi{background:rgba(20,40,30,0.03); padding:10px 12px; border-radius:10px; min-width:120px}
+    .kpi b{display:block; color:var(--green); font-size:18px}
+    .kpi span{font-size:13px; color:var(--muted)}
+
+    /* CTA/booking card */
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.98));
+      padding:18px;
+      border-radius:14px;
+      box-shadow: 0 6px 20px rgba(20,30,20,0.04);
+      border:1px solid rgba(20,30,20,0.02);
+    }
+    form label{font-size:13px;color:#3f5649}
+    input[type="text"], input[type="email"], input[type="tel"], textarea, select{
+      width:100%;
+      padding:10px 12px;
+      border-radius:8px;
+      border:1px solid rgba(20,30,20,0.08);
+      margin-top:8px;
+      font-size:14px;
+      box-sizing:border-box;
+      background:white;
+    }
+    textarea{min-height:88px; resize:vertical}
+    .form-row{display:flex; gap:8px}
+    .form-row > *{flex:1}
+
+    .small{font-size:13px;color:var(--muted);margin-top:8px}
+
+    /* Services */
+    .services{
+      padding:10px 28px 28px 28px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+    .service{
+      background:white;
+      border-radius:12px;
+      padding:16px;
+      box-shadow:0 6px 18px rgba(20,30,20,0.04);
+      border:1px solid rgba(20,30,20,0.02);
+    }
+    .service h3{margin:0 0 8px 0; color:var(--green); font-size:16px}
+    .service p{margin:0; color:var(--muted); font-size:14px; line-height:1.4}
+
+    /* Footer */
+    footer{
+      border-top:1px solid rgba(20,30,20,0.04);
+      padding:18px 28px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    footer .left, footer .right{display:flex; gap:12px; align-items:center}
+    footer a{color:var(--green); text-decoration:none; font-weight:600}
+
+    @media (max-width:960px){
+      .hero{grid-template-columns:1fr; padding:18px}
+      .services{grid-template-columns:1fr; padding:18px}
+      .logo{width:64px;height:64px;flex:0 0 64px}
+      .brand h1{font-size:18px}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="site" role="document" aria-label="Summer Roads Transportation website">
+    <header>
+      <div class="logo" aria-hidden="false">
+        <!-- Replace path with your actual logo (square) -->
+        <img src="assets/logo.png" alt="Summer Roads Transportation logo (eagle & frogs)" id="siteLogo">
+      </div>
+
+      <div class="brand">
+        <h1>Summer Roads Transportation</h1>
+        <p>HIPAA-aware medical courier — founded Aug 2025 · Houston</p>
+      </div>
+
+      <nav class="nav" aria-label="Top Navigation">
+        <a href="#services" class="btn btn-ghost" aria-label="View Services">Services</a>
+        <a href="#book" class="btn btn-primary" aria-label="Book a Pickup">Book a Pickup</a>
+        <a href="http://www.linkedin.com/in/summer-roads-transportation-b94a64386" target="_blank" rel="noopener noreferrer" class="btn" style="border-radius:10px;background:transparent;color:var(--green);font-weight:700">LinkedIn</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-left">
+          <h2 id="heroTitle">Trusted, temperature-controlled medical pickup & delivery</h2>
+          <p>Summer Roads specializes in HIPAA-compliant specimen transport, prescription deliveries, and urgent medical logistics for clinics, labs, and pharmacies across Houston. We combine trained personnel, certified packaging, and route-tracking so you get safe, verifiable deliveries every time.</p>
+
+          <div class="kpis" aria-hidden="false">
+            <div class="kpi"><b>Same-day service</b><span>Available for urgent pickups</span></div>
+            <div class="kpi"><b>Temp-monitored</b><span>Logger data for audits</span></div>
+            <div class="kpi"><b>HIPAA-ready</b><span>BAA & staff training</span></div>
+          </div>
+
+          <p class="small">We’re a local company with national standards — insured, compliant, and ready to partner with clinics to improve patient outcomes.</p>
+        </div>
+
+        <aside class="card" id="book" aria-labelledby="bookTitle">
+          <h3 id="bookTitle" style="margin:0 0 10px 0;color:var(--green)">Book a Pickup</h3>
+
+          <!-- Formspree example: replace action with your form endpoint -->
+          <form id="bookingForm" action="https://formspree.io/f/your-id" method="POST" onsubmit="handleSubmit(event)">
+            <label for="clinicName">Clinic / Facility name</label>
+            <input id="clinicName" name="clinicName" type="text" placeholder="Clinic name" required />
+
+            <div class="form-row" style="margin-top:10px">
+              <div>
+                <label for="contact">Contact name</label>
+                <input id="contact" name="contact" type="text" placeholder="Jane Doe" required />
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="(713) 555-1234" required />
+              </div>
+            </div>
+
+            <label for="email" style="margin-top:10px">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@clinic.org" required />
+
+            <label for="pickup" style="margin-top:10px">Pickup address</label>
+            <input id="pickup" name="pickup" placeholder="123 Clinic St, Houston, TX" required />
+
+            <label for="delivery" style="margin-top:10px">Delivery address</label>
+            <input id="delivery" name="delivery" placeholder="Receiving lab or pharmacy address" required />
+
+            <label for="details" style="margin-top:10px">Details (specimens, temp range, windows)</label>
+            <textarea id="details" name="details" placeholder="e.g., 2 blood specimens, 2–8°C, pickup window 09:00–10:00"></textarea>
+
+            <input type="hidden" name="_subject" value="New booking - Summer Roads" />
+            <input type="hidden" name="source" value="website" />
+            <div style="display:flex;gap:8px;margin-top:12px;">
+              <button type="submit" class="btn btn-primary" aria-label="Submit booking">Request Pickup</button>
+              <a href="tel:+13462949786" class="btn btn-ghost" style="align-self:center">Call Us</a>
+            </div>
+
+            <p id="formResponse" class="small muted" style="margin-top:8px">We respect HIPAA — do not submit PHI in this form. Use phone for urgent/patient-identifiable info.</p>
+          </form>
+        </aside>
+      </section>
+
+      <section id="services" class="services" aria-label="Services we provide">
+        <article class="service">
+          <h3>Specimen Transport (Temp-Controlled)</h3>
+          <p>Certified packaging & continuous temperature logging. Chain-of-custody forms and CSV exports available for audits. Ideal for pathology labs and outpatient clinics.</p>
+        </article>
+
+        <article class="service">
+          <h3>Pharmacy & Medication Deliveries</h3>
+          <p>Secure prescription transport and scheduled runs. We offer same-day delivery and proof-of-delivery receipts to ensure compliance and patient safety.</p>
+        </article>
+
+        <article class="service">
+          <h3>On-Demand & Scheduled Routes</h3>
+          <p>Flexible scheduling for recurring clinics, stat pickups, and transport for diagnostics. Route optimization reduces transit times and improves reliability.</p>
+        </article>
+
+      </section>
+    </main>
+
+    <footer>
+      <div class="left">
+        <div style="display:flex;flex-direction:column">
+          <strong style="color:var(--green)">Summer Roads Transportation</strong>
+          <span class="muted">Founded Aug 2025 — Houston, TX</span>
+        </div>
+      </div>
+
+      <div class="right">
+        <a href="mailto:hello@summerroadstransportation.com">hello@summerroadstransportation.com</a>
+        <a href="tel:+13462949786" aria-label="Call Summer Roads">(346) 294-9786</a>
+        <a href="http://www.linkedin.com/in/summer-roads-transportation-b94a64386" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple client-side form UX + AJAX fallback to Formspree POST
+    async function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const responseBox = document.getElementById('formResponse');
+      responseBox.textContent = 'Sending…';
+      const url = form.action;
+      const data = new FormData(form);
+
+      try{
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: data
+        });
+        if(res.ok){
+          responseBox.textContent = 'Request received. We will contact you shortly.';
+          form.reset();
+        } else {
+          const text = await res.text();
+          responseBox.textContent = 'Submission failed. Please call us for urgent requests.';
+          console.error('Form error', res.status, text);
+        }
+      } catch(err){
+        console.error(err);
+        responseBox.textContent = 'Network error — please call us to book.';
+      }
+    }
+
+    // Accessibility: focus on first input if hash is #book
+    if(location.hash === '#book'){
+      const el = document.getElementById('clinicName');
+      if(el) setTimeout(()=> el.focus(), 300);
+    }
+  </script>
+</body>
+</html>
+
+Page 1
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Roads Transportation</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { text-align: center; padding: 40px; background: #fdfcf7; }
+    header img { max-width: 200px; }
+    nav { text-align: center; margin: 20px; }
+    nav a { margin: 0 15px; text-decoration: none; font-weight: bold; color: #1a1a1a; }
+    section { padding: 50px 20px; }
+    .services { background: #f3f3f3; }
+    .cta { text-align: center; padding: 50px; background: #2e4a29; color: white; }
+    .cta button { padding: 15px 30px; background: #d6b85a; border: none; cursor: pointer; font-size: 16px; }
+    footer { text-align: center; padding: 20px; background: #1a1a1a; color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="YOUR_LOGO_FILE.jpeg" alt="Summer Roads Transportation Logo">
+    <h1>Summer Roads Transportation</h1>
+    <p>Reliable Medical Courier & Patient Transportation Services</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded in August 2025, Summer Roads Transportation delivers safe, on-time, and professional medical courier and patient transport services. Our mission is to connect healthcare providers, pharmacies, and patients with reliable delivery solutions that matter most.</p>
+    <p><a href="http://www.linkedin.com/in/summer-roads-transportation-b94a64386" target="_blank">Visit our LinkedIn</a></p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>⚕️ Medical Courier Service (specimens, prescriptions, supplies)</li>
+      <li>🚑 Patient Non-Emergency Transport</li>
+      <li>🏥 Healthcare Facility Logistics</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="cta">
+    <h2>Work With Us</h2>
+    <p>Need a trusted medical courier or transport partner? Get in touch today.</p>
+    <button onclick="window.location.href='mailto:info@summerroads.com'">Email Us</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Summer Roads Transportation | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
